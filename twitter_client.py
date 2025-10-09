@@ -18,12 +18,15 @@ def create_twitter_client(api_key, api_key_secret, access_token, access_token_se
             access_token_secret=access_token_secret,
             wait_on_rate_limit=True
         )
+        print(f" ============ client: {client}")
         me = client.get_me()                    # 25 request/24h
         if me.data:
+            print(f" ============ me.data: {me.data}")
             logger.info(f"Auth thành công. Username: {me.data.username}")
             return client
         else:
             raise Exception("Auth thất bại!")
+        # return client
     except Exception as e:
         logger.error(f"Lỗi tạo Twitter client: {e}")
         return None

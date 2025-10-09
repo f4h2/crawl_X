@@ -22,7 +22,8 @@ class Config:
     ACCESS_TOKEN_SECRET = os.getenv("ACCESS_TOKEN_SECRET", "")
     BEARER_TOKEN = os.getenv("BEARER_TOKEN", "")
 
-    KAFKA_TOPIC = os.getenv("KAFKA_TOPIC","")
+    KAFKA_TOPIC_FORUM = os.getenv("KAFKA_TOPIC_FORUM","")
+    KAFKA_TOPIC_FORUM_COMMENT = os.getenv("KAFKA_TOPIC_FORUM_COMMENT","")
 
 
 

@@ -1,0 +1,8 @@
+python-json-logger
+pytz
+tweepy
+kafka-python
+pymongo
+python-dotenv
+python-dateutil
+
